@@ -1,0 +1,12 @@
+# Secret keys
+.env
+
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller output
+build/
+dist/
+*.spec
